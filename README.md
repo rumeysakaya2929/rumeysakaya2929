@@ -1,16 +1,55 @@
-## Hi there 👋
 
-<!--
-**rumeysakaya2929/rumeysakaya2929** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rümeysa Kaya 👋
 
-Here are some ideas to get you started:
+**Final-year Computer Engineering Student | Artificial Intelligence & Data Science**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a final-year Computer Engineering student at Afyon Kocatepe University, interested in Artificial Intelligence, Data Science, and Software Development.
+
+I enjoy working on data-driven projects, exploring machine learning techniques, and developing practical software solutions.
+
+## Technical Skills
+
+**Programming Languages**
+
+Python · C · TypeScript
+
+**Data Science & Machine Learning**
+
+Pandas · NumPy · Matplotlib · Scikit-learn
+
+**Development & Databases**
+
+React Native · Expo · Firebase · PostgreSQL · Jupyter Notebook
+
+## Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Data Science & Data Analytics
+- Data Analysis & Visualization
+- Software Development
+- Database Technologies
+
+## Featured Projects
+
+### ResearchRadar
+An AI-supported platform for academic research trend analysis.
+
+*Data Quality · Exploratory Data Analysis · PostgreSQL*
+
+### CampusSwap
+A mobile marketplace application for university students to buy, sell, and exchange second-hand products and study materials.
+
+*React Native · Expo · TypeScript · Firebase*
+
+### Turkish Fake News Detection
+An ongoing graduation project focused on classifying Turkish news articles using machine learning and NLP techniques.
+
+*TF-IDF · BERTurk · Machine Learning*
+
+### Short Message Language Detection
+A completed project that identifies the language of short texts using Mozilla Common Voice data.
+
+*Natural Language Processing · Character N-grams · Word N-grams*
+
